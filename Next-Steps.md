@@ -1,6 +1,7 @@
 # Next Steps
 ## Behind The Scenes
 
+* Define regression tests in hebrew_quiz/tests.py
 * Improve Django handling for unique users
 * Initial framework development : Create Google Apps project to provide a webserver for testing
 * Create linked Facebook App : Link Google App to Facebook (but keep access restricted)
@@ -11,14 +12,14 @@
 
 * Add database for Hebrew cursive letters
 * Add database for old Hebrew heiroglyphics
-** Add database for letter meanings 
+	* Add database for letter meanings 
 * Add database for Hebrew words
-** Hebrew and transliterated to English
-** Vocabulary sections from Hebrew textbook 
+	* Hebrew and transliterated to English
+	* Vocabulary sections from Hebrew textbook 
 * Add database for Hebrew passages
-** Categorize based on required vocabulary 
+	* Categorize based on required vocabulary 
 * Add database for Hebrew readings
-** Categorize based on required vocabulary 
+	* Categorize based on required vocabulary 
 
 ## Learning Assist
 
@@ -35,4 +36,3 @@
 * Update answer picker function to change based on difficulty level
 * Update user progress function to change difficulty level as needed
 * Update question picker function to transition between question groups based on difficulty level
- 
